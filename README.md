@@ -4,7 +4,7 @@ Project Overview
 
 Employee turnover is a critical challenge for organizations. High attrition increases recruitment costs, reduces productivity, and impacts team morale.
 
-Key insights:
+#Key insights:
 
 Low satisfaction strongly increases attrition
 
@@ -16,7 +16,7 @@ Employees not promoted in 5 years have higher exit probability
 
 Certain departments show higher turnover patterns
 
-Model Building – Logistic Regression
+# Model Building – Logistic Regression
 Steps:
 
 Data Cleaning
